@@ -1,0 +1,32 @@
+{
+  "name": "even-findcafe",
+  "private": true,
+  "version": "0.1.0",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5180 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "preview": "vite preview --host 0.0.0.0 --port 5180 --strictPort",
+    "qr": "evenhub qr --port 5180",
+    "sim": "evenhub-simulator http://localhost:5180",
+    "pack": "npm run build && mkdir -p dist-pack && evenhub pack app.json ./dist -o dist-pack/app.ehpk",
+    "docker:up": "docker compose up -d --build",
+    "docker:down": "docker compose down",
+    "docker:logs": "docker compose logs -f dev",
+    "docker:qr": "scripts/qr.sh",
+    "docker:sh": "docker compose exec dev bash"
+  },
+  "dependencies": {
+    "@evenrealities/even_hub_sdk": "0.0.16"
+  },
+  "devDependencies": {
+    "@evenrealities/evenhub-cli": "0.2.0",
+    "@evenrealities/evenhub-simulator": "0.9.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.6",
+    "vitest": "^5.1.2"
+  }
+}

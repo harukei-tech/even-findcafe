@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Find Cafe</title>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Find Cafe</h1>
+        <p id="status">起動中...</p>
+        <div class="actions">
+          <button id="refresh" type="button">再検索</button>
+          <button id="wider" type="button">範囲を広げる</button>
+        </div>
+      </header>
+
+      <section id="target" class="target" hidden>
+        <h2>案内中</h2>
+        <p id="target-name" class="target-name"></p>
+        <p id="target-info" class="target-info"></p>
+        <p class="note">詳しい徒歩ルートは地図アプリで:</p>
+        <div class="links">
+          <a id="link-google" target="_blank" rel="noopener">Google マップ</a>
+          <a id="link-apple" target="_blank" rel="noopener">Apple マップ</a>
+          <a id="link-osm" target="_blank" rel="noopener">OSM</a>
+        </div>
+        <button id="stop" type="button" class="secondary">案内を終了</button>
+      </section>
+
+      <section>
+        <h2>付近のカフェ (タップで眼鏡に案内を表示)</h2>
+        <ul id="cafes" class="cafes"></ul>
+        <p class="attribution">地図データ © OpenStreetMap contributors</p>
+      </section>
+
+      <details>
+        <summary>Log</summary>
+        <div id="log"></div>
+      </details>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

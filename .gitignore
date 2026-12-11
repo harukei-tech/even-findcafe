@@ -1,0 +1,23 @@
+# 依存関係・ビルド成果物
+node_modules/
+dist/
+dist-pack/
+*.ehpk
+
+# ログ (Even Terminal のログには PC のパスなどが入る)
+*.log
+even-terminal-*.log
+
+# 秘密情報・ローカル設定 (今は使っていないが、誤って追加しないように)
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# OS / エディタ
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp

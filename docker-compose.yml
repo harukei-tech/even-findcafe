@@ -1,0 +1,19 @@
+services:
+  dev:
+    build: .
+    image: even-findcafe-dev
+    container_name: even-findcafe-dev
+    ports:
+      # Docker Desktop はこのポートを Windows ホスト側で公開する
+      # → 同じ LAN のスマホから http://<Windows の IP>:5180 で届く
+      - "5180:5180"
+    volumes:
+      - .:/app
+      - node_modules:/app/node_modules
+    environment:
+      # WSL のファイルを bind mount するとファイル変更通知が届かないことがあるのでポーリング
+      - VITE_USE_POLLING=1
+    init: true
+
+volumes:
+  node_modules:

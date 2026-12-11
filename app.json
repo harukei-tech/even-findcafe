@@ -1,0 +1,31 @@
+{
+  "package_id": "com.harukei.findcafe",
+  "edition": "202601",
+  "name": "Find Cafe",
+  "version": "0.1.0",
+  "min_app_version": "2.2.10",
+  "min_sdk_version": "0.0.16",
+  "entrypoint": "index.html",
+  "permissions": [
+    {
+      "name": "location",
+      "desc": "Uses your current location to find nearby cafes and to give turn-by-turn walking directions to the one you choose."
+    },
+    {
+      "name": "network",
+      "desc": "Searches nearby cafes (OpenStreetMap: Nominatim / Overpass) and gets walking routes (OSRM by FOSSGIS).",
+      "whitelist": [
+        "https://nominatim.openstreetmap.org",
+        "https://overpass-api.de",
+        "https://maps.mail.ru",
+        "https://overpass.private.coffee",
+        "https://overpass.kumi.systems",
+        "https://routing.openstreetmap.de"
+      ]
+    }
+  ],
+  "supported_languages": [
+    "en",
+    "ja"
+  ]
+}
